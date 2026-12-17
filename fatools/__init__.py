@@ -3,7 +3,7 @@
 Jalali calendar conversion, Persian digits and number words, and
 validators for Iranian national codes, mobile numbers, and bank cards.
 
-Author: Amir Mohammad Fathi
+Author: AF Developer
 License: MIT
 """
 

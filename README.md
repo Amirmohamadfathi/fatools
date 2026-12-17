@@ -15,7 +15,7 @@ pip install .
 Or install directly from GitHub:
 
 ```bash
-pip install git+https://github.com/Amirmohamadfathi/fatools.git
+pip install git+https://github.com/hell-developer/fatools.git
 ```
 
 ## Usage
@@ -111,4 +111,4 @@ pip install .
 
 ## License
 
-MIT © 2026 [Amir Mohammad Fathi](https://github.com/Amirmohamadfathi)
+MIT © 2026 [AF Developer](https://github.com/hell-developer)
